@@ -1,9 +1,9 @@
 .PHONY: lint test check
 
 lint:
-ruff check .
+	ruff check .
 
 test:
-pytest tests/unit
+	pytest tests/unit
 
 check: lint test
