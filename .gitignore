@@ -1,29 +1,78 @@
-# Python virtual environments
+# Python
 .venv/
 venv/
 env/
-
-# Python cache
 __pycache__/
 *.py[cod]
-
-# Test and lint caches
+*.egg-info/
 .pytest_cache/
 .ruff_cache/
 .coverage
 htmlcov/
 
-# Build artifacts
+# Build
 build/
 dist/
-*.egg-info/
 
-# Environment variables and secrets
+# Node / Frontend
+node_modules/
+frontend/dist/
+frontend/.vite/
+coverage/
+
+# Environment and secrets
 .env
 .env.*
 !.env.example
+**/.env
+**/.env.*
+!**/.env.example
 
-# IDE and OS files
+# Local database and generated files
+data/
+artifacts/
+backups/
+*.db
+*.sqlite
+*.sqlite3
+*.db-wal
+*.db-shm
+
+# Backup files
+*.bak
+*.backup
+*.backup-*
+
+# IDE / OS
 .vscode/
 .idea/
 .DS_Store
+
+# Local project data
+data/
+artifacts/
+backups/
+*.db
+*.sqlite
+*.sqlite3
+*.db-wal
+*.db-shm
+*.bak
+*.backup*
+*.backup-*
+
+# Frontend
+node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Editor and visual refinement backups
+*.before-*
+
+# Temporary TypeScript build information
+*.tsbuildinfo
+
+# All development backups
+*.before-*
+*.failed-redesign
+*.pre-redesign
